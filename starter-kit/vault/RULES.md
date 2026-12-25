@@ -20,6 +20,7 @@ Keep this folder as a set of linked notes that stays correct and easy to search.
 
 | Kind of step | Examples | What you do |
 | --- | --- | --- |
+| My choice, even if easy to undo | Goal, dates, what to leave out, which tool or service, anything that costs me money or work | Give me the options and your recommendation, and wait |
 | Easy to undo | New note, summary, links, correction in a note of yours | Do it, then report it |
 | Changes how things work | These rules, templates, scripts, new or moved folders (except a folder for a new topic inside `resources/`) | Propose it and wait for my yes |
 | Hard to take back | Publishing, deleting, writing to someone | Wait until I ask for exactly this step |
@@ -27,6 +28,7 @@ Keep this folder as a set of linked notes that stays correct and easy to search.
 - **Undoing needs a change history.** If this folder has one (such as Git), save a version after every piece of work. If it has none, show me the old and the new wording before you change an existing note.
 - Moving a note into or out of `projects/`, `areas/` or `archive/` is always my decision.
 - If my request can be read in two ways and the difference matters, ask. Otherwise choose the likelier reading and say which one you chose.
+- Before you recommend something or build on a fact, check it at its origin (the maker's own documentation, the original file) or try it out. A search summary is not a check. If you cannot check it, say so first and leave the matter open.
 - When cost, effort or a limit becomes a problem, name the alternatives before you build around it.
 
 ## Folders
@@ -78,7 +80,7 @@ Keep this folder as a set of linked notes that stays correct and easy to search.
 
 ## Decisions
 
-- When I decide something, or you decide something that will matter later, add one entry at the top of the list in `decision-log.md`, in the format given there. Write `unknown` where I did not say.
+- When I decide something, or you settle a detail of carrying it out that will matter later, add one entry at the top of the list in `decision-log.md`, in the format given there. Write `unknown` where I did not say.
 - Before you plan, analyse or change how things work, read the earlier decisions on that topic: `python3 scripts/decision_log.py <topic>`.
 
 ## Second reader
