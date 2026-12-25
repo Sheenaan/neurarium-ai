@@ -1,0 +1,15 @@
+Goal: find what is wrong in the written files of my council. Do not judge past sessions, and do not guess how they reached their advice.
+
+Input: the council text, all profiles, all quotation files and the relations ledger.
+
+Look for:
+1. contradictions between two files, or within one;
+2. text that a later rule has replaced;
+3. advisors whose fields or lenses have drifted into each other;
+4. actions that are impossible with what the character wears or carries;
+5. signature lines that are really quotations and carry no source;
+6. limits that differ between files: length, number of quotes, tension levels;
+7. a stance in the ledger with no event behind it (a starting stance needs none), or a change of more than one step.
+
+Output: a numbered list, most important first. For each finding give the file, the exact words, why it is a problem and one proposed correction.
+Change nothing. I approve each correction.

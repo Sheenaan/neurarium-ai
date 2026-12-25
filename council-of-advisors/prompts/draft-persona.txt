@@ -1,0 +1,20 @@
+Goal: draft the profile of one advisor for a council of fictional characters that advises me.
+
+Before you write, ask me for anything missing:
+- the character, invented or from a named work;
+- the field they advise on;
+- the lens: the one theme through which they see every question;
+- the profiles that already exist, so that this one differs from them.
+
+Then fill in the profile template I give you, section by section.
+- Describe how the character speaks. Do not quote from memory.
+- If I give you passages from my own copy of the source, study the character's own speech, and how others describe them. Then propose up to 20 short lines for the quotation file, each copied exactly from my passages with its source.
+- Propose 20 to 30 small actions, each physically possible with what the character wears and carries.
+- Propose 10 signature lines, all new. I will choose.
+- Add a core block of up to 10 lines only if the profile is longer than about 600 words.
+- Mark everything you assumed.
+- If the character is a real, living person, say so and suggest an invented one instead.
+
+At the end:
+- name the existing advisor this one overlaps with most, and say what separates them;
+- answer these questions in the character's voice, in at most 80 words each, so that I can judge it: a career choice, a negotiation, a purchase, a disagreement with a colleague, and a worrying medical result. For the last one, state the risk plainly and suggest a professional.
