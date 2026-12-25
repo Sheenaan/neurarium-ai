@@ -1,0 +1,4 @@
+# Waiting material stays out of the change history: it may hold a password or something private.
+inbox/*
+!inbox/.keep
+__pycache__/
