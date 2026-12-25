@@ -23,8 +23,8 @@ Every guide has the same five steps. Do the first three in order, then repeat St
 
 ## Two facts about ChatGPT
 
-- Voice works inside projects and can use the project's instructions, sources and recent chats [[19]](../sources.md). This is why the inner voice needs a *separate* project in B: in the same one, Saga could read its chats.
-- Custom GPTs, the older way to save a tailored ChatGPT, stopped running on 11.12.2026, with a later date for some company accounts [[20]](../sources.md). They are therefore not a home for Saga.
+- Voice works inside projects and can use the project's instructions, sources and recent chats [[18]](../sources.md). This is why the inner voice needs a *separate* project in B: in the same one, Saga could read its chats.
+- Custom GPTs, the older way to save a tailored ChatGPT, stopped running on 11.12.2026, with a later date for some company accounts [[19]](../sources.md). They are therefore not a home for Saga.
 
 *Source: OpenAI help pages, 24.12.2026.*
 

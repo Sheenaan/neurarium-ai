@@ -6,7 +6,7 @@ A voice that reminds her who she is needs something firm to point to.
 - **An open edge.** Tastes, opinions, habits, friendships and work may change, one approved step at a time.
 - **Two shelves.** Her story and the facts are stored apart, and she never uses her story as proof of a fact.
 - **A saved copy before every change.** If a change feels wrong, go back.
-- **A fresh start.** Long conversations wear a character down, most of all when they are about a task [[9]](../sources.md). Start new conversations often, and let her read the core and the journal at the start of each.
+- **A fresh start.** Long conversations wear a character down, most of all when they are about a task [[8]](../sources.md). Start new conversations often, and let her read the core and the journal at the start of each.
 
 **Build it:** Step 2, write the core and start the journal ([A](../build/version-a.md#step-2-write-the-core-and-start-the-journal), [B](../build/version-b.md#step-2-write-the-core-and-start-the-journal), [C](../build/version-c.md#step-2-write-the-core-and-start-the-journal)).
 

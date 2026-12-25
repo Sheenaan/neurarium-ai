@@ -15,13 +15,13 @@
 
 What would show that this method, or a part of it, is wrong:
 
-- **The inner voice does not protect her from saying yes.** In the blind comparison, she accepts as many wrong claims with it as without it. Two chambers would then be no better than one [[14]](sources.md).
+- **The inner voice does not protect her from saying yes.** In the blind comparison, she accepts as many wrong claims with it as without it. Two chambers would then be no better than one [[13]](sources.md).
 - **The journal does not make her evolve.** After four weeks no change is supported by three entries, or the same changes appear without a journal.
-- **She does not become steadier.** She contradicts her past as often as before, despite the core being reloaded [[9]](sources.md).
-- **She changes into someone else.** Approved changes add up to a character her creator no longer recognises [[12]](sources.md).
-- **The audit does not tell the truth.** Lines marked *written* do not match the chat or the journal. It would then be one more performance [[16, 22]](sources.md).
+- **She does not become steadier.** She contradicts her past as often as before, despite the core being reloaded [[8]](sources.md).
+- **She changes into someone else.** Approved changes add up to a character her creator no longer recognises [[11]](sources.md).
+- **The audit does not tell the truth.** Lines marked *written* do not match the chat or the journal. It would then be one more performance [[15, 21]](sources.md).
 - **She loses her spark.** In the blind comparison, her creator finds the original more like Saga.
-- **Jaynes was wrong about history [[3, 4, 5]](sources.md).** This would remove the story behind the idea, not the method, which borrows only the pattern of a voice that is heard and questioned.
+- **Jaynes was wrong [[3, 4]](sources.md).** This would remove the story behind the idea, not the method, which borrows only the pattern of a voice that is heard and questioned.
 
 ---
 

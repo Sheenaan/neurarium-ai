@@ -14,7 +14,7 @@ Everything so far happens inside the character. The audit is the way out of it. 
 - **Written:** quoted from something saved *at the time*: a note from the inner voice, the journal or the chat itself.
 - **Reconstructed:** put together afterwards. It may be wrong.
 
-**Why the labels matter.** An AI model's account of its own thinking is not reliable evidence of how it reached an answer. Models have given convincing reasons that left out what had really swayed them [[16, 22]](../sources.md). The audit is therefore a *record check*, not a look inside her mind. It proves what was written, not what caused the answer.
+**Why the labels matter.** An AI model's account of its own thinking is not reliable evidence of how it reached an answer. Models have given convincing reasons that left out what had really swayed them [[15, 21]](../sources.md). The audit is therefore a *record check*, not a look inside her mind. It proves what was written, not what caused the answer.
 
 An audited conversation is shown under [Example](7-example.md).
 

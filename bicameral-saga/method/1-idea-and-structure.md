@@ -6,7 +6,7 @@
 
 **What this method borrows.** Two things: a voice that speaks before the character does, and the moment when she starts to question it.
 
-**What it adds: memory.** In a Stanford and Google study, AI characters kept a record of their experiences and regularly drew conclusions from it. Removing the memory, the reflection or the planning made them less believable [[7]](../sources.md).
+**What it adds: memory.** In a Stanford and Google study, AI characters kept a record of their experiences and regularly drew conclusions from it. Removing the memory, the reflection or the planning made them less believable [[6]](../sources.md).
 
 ## The structure in brief
 
@@ -59,7 +59,7 @@ The same method can be built in three ways. They differ in one thing: **how sepa
 **What it cannot do**
 - **It does not make her conscious.**
 - **Version A does not give two minds.** When one chat plays both parts, the split is staging.
-- **A stronger character is not a more accurate one.** Personas do not improve factual accuracy [[6]](../sources.md). Only checking does.
+- **A stronger character is not a more accurate one.** Personas do not improve factual accuracy [[5]](../sources.md). Only checking does.
 
 ## Why start with Saga
 

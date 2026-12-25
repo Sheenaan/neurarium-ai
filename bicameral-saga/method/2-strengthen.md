@@ -15,7 +15,7 @@ The inner voice has three jobs, and only these:
 
 **In A and B, the third point is weaker.** In A, the voice has already heard the hoped-for answer. In B, it speaks before the conversation, on a question prepared in advance.
 
-**Do not order the inner voice to disagree.** In human groups, real dissent improved thinking, and a role-played devil's advocate did not match it [[8]](../sources.md). It must judge first and may well agree.
+**Do not order the inner voice to disagree.** In human groups, real dissent improved thinking, and a role-played devil's advocate did not match it [[7]](../sources.md). It must judge first and may well agree.
 
 **Build it:** Step 1, set up the inner voice ([A](../build/version-a.md#step-1-set-up-the-inner-voice), [B](../build/version-b.md#step-1-set-up-the-inner-voice), [C](../build/version-c.md#step-1-set-up-the-inner-voice)), and Step 3, ask a big question ([A](../build/version-a.md#step-3-ask-a-big-question), [B](../build/version-b.md#step-3-ask-a-big-question), [C](../build/version-c.md#step-3-ask-a-big-question)).
 
