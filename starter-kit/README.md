@@ -45,9 +45,18 @@ A small, working set of files for one person and one AI assistant. You bring the
 | "Process the inbox" | New material is filed, summarised and linked |
 | A question about your notes | An answer from the notes, naming them |
 | "Decision: …" | An entry in the decision log |
-| "Check the notes" | The script runs; the assistant proposes fixes and waits |
+| "Check the notes" | The script runs; the assistant proposes fixes, looks whether the rules have grown too long, and waits |
+| "Split the rules" | One routine moves into a file of its own, after your yes |
 | "Delete …", "Archive …" | It happens, for exactly what you named |
 | "Have this checked" | The assistant starts a fresh helper, or names the files for a new conversation that you start |
+
+## Reminder: when the rules grow
+
+The rules file (`RULES.md`, or the name you gave it in step 2) starts at about 110 lines and grows with every correction. A long file is followed less well; the maker of Claude [recommends](https://code.claude.com/docs/en/memory) staying under 200 lines.
+
+- **Check it** once a month: say "Check the notes". The assistant then looks at the length as well and reminds you.
+- **Split it** when it passes about 200 lines (fewer if the lines are long), or when one routine takes up a long passage that other work never needs. Say "Split the rules". The steps are in the rules file under "When this file grows".
+- **Test it** afterwards in a new conversation, with an ordinary request. Ask which files the assistant opened, and compare its work with the steps. In our small test with skills, the smallest AI model missed the right file in 2 of 3 cases until the request named it ([how we tested](https://neurarium.org/setup/#how-the-skills-were-tested)).
 
 ## The second reader
 
